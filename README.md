@@ -11,7 +11,8 @@
 <h3 align="center">Professional experience</h3>
 
 <div align="center">
-  <p><img alt="CLAMOS badge" src="https://img.shields.io/badge/WORK-CLAMOS-8A2BE2?style=flat&labelColor=E6E6FA"/>&nbsp;<sub><sup>@clamos FE developer (2024.09 ~ now)</sup></sub></p>
+  <p><img alt="LINKFLOW badge" src="https://img.shields.io/badge/WORK-LINKFLOW-8A2BE2?style=flat&labelColor=E6E6FA"/>&nbsp;<sub><sup>@linkflow FE developer (2026.04 ~ now)</sup></sub></p>
+  <p><img alt="CLAMOS badge" src="https://img.shields.io/badge/WORK-CLAMOS-8A2BE2?style=flat&labelColor=E6E6FA"/>&nbsp;<sub><sup>@clamos FE developer (2024.09 ~ 2026.04)</sup></sub></p>
   <p><img alt="AIPIM badge" src="https://img.shields.io/badge/WORK-AIPIM-8A2BE2?style=flat&labelColor=E6E6FA"/>&nbsp;<sub><sup>@aipim FE developer (2022.04 ~ 2024.09)</sup></sub></p>
 </div>
 
